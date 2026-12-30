@@ -1,0 +1,322 @@
+
+/* =====================================
+   AI CAREER NAVIGATOR - DARK UI
+===================================== */
+
+.stApp {
+    background: #0B0B14;
+    color: #F4F4FA;
+    font-family: 'Inter', sans-serif;
+}
+
+/* =====================================
+   MAIN LAYOUT
+===================================== */
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* =====================================
+   MAIN APPLICATION HEADER
+===================================== */
+
+.main-header {
+    padding: 8px 0 25px 0;
+}
+
+.main-header h1 {
+    font-size: 38px;
+    font-weight: 800;
+    background: linear-gradient(
+        90deg,
+        #C4B5FD,
+        #818CF8,
+        #60A5FA
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.main-header p {
+    color: #9999B0;
+    font-size: 15px;
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+section[data-testid="stSidebar"] {
+    background: #11111D;
+    border-right: 1px solid #29293D;
+}
+
+section[data-testid="stSidebar"] > div {
+    padding-top: 2rem;
+}
+
+.sidebar-brand {
+    padding: 10px 0 20px 0;
+}
+
+.sidebar-brand h2 {
+    color: #A78BFA !important;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.sidebar-brand p {
+    color: #85859B;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Sidebar Navigation */
+
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 10px;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background: #191929;
+    border: 1px solid #29293D;
+    border-radius: 10px;
+    padding: 12px;
+    transition: 0.2s ease;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background: #282044;
+    border-color: #8B5CF6;
+}
+
+/* =====================================
+   HEADINGS
+===================================== */
+
+h1, h2, h3 {
+    color: #F5F3FF !important;
+    font-weight: 700 !important;
+}
+
+h2 {
+    font-size: 27px !important;
+    letter-spacing: -0.4px;
+}
+
+h3 {
+    font-size: 19px !important;
+    letter-spacing: -0.4px;
+}
+
+/* =====================================
+   PREMIUM DASHBOARD CARDS
+===================================== */
+
+div[data-testid="stHorizontalBlock"] > div[data-testid="column"] {
+    background: linear-gradient(
+        145deg,
+        #171727,
+        #131321
+    );
+    border: 1px solid #343450;
+    border-radius: 16px;
+    padding: 22px;
+    transition: all 0.25s ease;
+}
+
+div[data-testid="stHorizontalBlock"] > div[data-testid="column"]:hover {
+    border-color: #7654C8;
+    box-shadow: 0 0 18px rgba(124, 58, 237, 0.12);
+}
+
+/* =====================================
+   METRIC CARDS
+===================================== */
+
+div[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #201B38,
+        #171727
+    );
+    border: 1px solid #51417A;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #A5A5BC;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #A78BFA;
+    font-weight: 800;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.stButton > button {
+    background: linear-gradient(
+        100deg,
+        #7C3AED,
+        #4F46E5
+    );
+    color: white;
+    border: 1px solid #8B5CF6;
+    border-radius: 10px;
+    padding: 0.65rem 1.2rem;
+    min-height: 48px;
+    font-size: 15px;
+    font-weight: 650;
+    letter-spacing: 0.3px;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.18);
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(
+        100deg,
+        #8B5CF6,
+        #6366F1
+    );
+    border-color: #C4B5FD;
+    color: white;
+    transform: translateY(-1px);
+}
+
+/* =====================================
+   INPUT FIELDS
+===================================== */
+
+.stTextInput input,
+.stTextArea textarea {
+    background: #171727;
+    color: #F5F5FA;
+    border: 1px solid #393952;
+    border-radius: 10px;
+}
+
+.stTextArea textarea:focus,
+.stTextInput input:focus {
+    border-color: #8B5CF6;
+    box-shadow: 0 0 0 1px #8B5CF6;
+}
+
+/* =====================================
+   FILE UPLOADER
+===================================== */
+
+div[data-testid="stFileUploader"] {
+    background: #1C1B30;
+    border: 1px dashed #8B5CF6;
+    border-radius: 14px;
+    padding: 15px;
+}
+
+div[data-testid="stFileUploader"] section {
+    background: transparent;
+}
+
+/* =====================================
+   CHAT INTERFACE
+===================================== */
+
+div[data-testid="stChatMessage"] {
+    background: #171727;
+    border: 1px solid #30304A;
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+div[data-testid="stChatInput"] {
+    background: #171727;
+    border: 1px solid #51417A;
+    border-radius: 12px;
+}
+
+/* =====================================
+   PROGRESS BAR
+===================================== */
+
+div[data-testid="stProgressBar"] > div > div {
+    background: linear-gradient(
+        90deg,
+        #7C3AED,
+        #6366F1
+    );
+}
+
+/* =====================================
+   EXPANDERS
+===================================== */
+
+div[data-testid="stExpander"] {
+    background: #151523;
+    border: 1px solid #30304A;
+    border-radius: 12px;
+}
+
+/* =====================================
+   DIVIDERS
+===================================== */
+
+hr {
+    border-color: #30304A;
+}
+
+/* =====================================
+   ALERTS
+===================================== */
+
+div[data-testid="stAlert"] {
+    background: #1B1B2D;
+    border-radius: 9px;
+    border: 1px solid #393952;
+}
+
+/* =====================================
+   CIRCULAR COMPATIBILITY SCORE
+===================================== */
+
+.score-card {
+    background: linear-gradient(
+        145deg,
+        #201B38,
+        #171727
+    );
+    border: 1px solid #51417A;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 250px;
+}
+
+.score-label {
+    color: #B8A6F5;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.score-card svg circle:nth-child(2) {
+    filter: drop-shadow(0 0 5px #8B5CF6);
+}
+
+.score-description {
+    color: #A1A1B5;
+    font-size: 12px;
+}
